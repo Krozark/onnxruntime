@@ -1169,8 +1169,8 @@ Return Value:
     bool cap_lsx = hwcap & HWCAP_LOONGARCH_LSX;
 
     if( cap_lasx ){
-        this->GemmFloatKernel = MlasGemmFloatKernelLasx;
-        this->GemmDoubleKernel = MlasGemmDoubleKernelLasx;
+//        this->GemmFloatKernel = MlasGemmFloatKernelLasx;
+//        this->GemmDoubleKernel = MlasGemmDoubleKernelLasx;
         this->ConvNchwFloatKernel = MlasConvNchwFloatKernelLasx;
         this->ConvNchwcFloatKernel = MlasConvNchwcFloatKernelLasx;
         this->ConvDepthwiseFloatKernel = MlasConvDepthwiseFloatKernelLasx;
@@ -1194,7 +1194,7 @@ Return Value:
         this->GemmS8S8Dispatch = &MlasGemmS8X8DispatchLSX;
         this->GemmS8U8Dispatch = &MlasGemmS8X8DispatchLSX;
     }else if( cap_lsx ){
-        this->GemmFloatKernel = MlasGemmFloatKernelLSX;
+//        this->GemmFloatKernel = MlasGemmFloatKernelLSX;
 
         this->GemmU8S8Dispatch = &MlasGemmU8X8DispatchLSX;
         this->GemmU8U8Dispatch = &MlasGemmU8X8DispatchLSX;
